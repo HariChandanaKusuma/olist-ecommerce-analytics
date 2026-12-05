@@ -1,0 +1,22 @@
+# .gitignore = a list of files Git should NOT upload to GitHub.
+
+# 1. Raw Kaggle data: too big for GitHub (geolocation alone is 61 MB),
+#    and anyone can download it from Kaggle using the link in the README.
+data/raw/
+
+# 2. Cleaned CSV exports: can also be large. The steps to recreate them
+#    live in the Excel workbook and the SQL files, which ARE uploaded.
+data/clean/*.csv
+
+# 3. Mac system junk files (Finder creates these automatically)
+.DS_Store
+
+# 4. Temporary lock files Excel creates while a file is open
+~$*
+
+# 5. Personal learning files: stay on my laptop only
+CLAUDE.md
+PROGRESS.md
+notes/W*-D*.md
+notes/Excel-phase-review.md
+notes/SQL-cheatsheet.md
