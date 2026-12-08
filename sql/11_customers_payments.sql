@@ -67,4 +67,4 @@ SELECT
     round(sum(payment_value),2) as total_payment
 FROM order_payments
 where payment_type='credit_card'
-group by num_installments
+group by num_installments;

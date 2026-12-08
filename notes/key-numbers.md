@@ -84,3 +84,9 @@ Add a row each time we compute something we may quote later (README, interview, 
 | Correlation: delivery days vs stars | **r = −0.33** (moderate) | CORR(delivered − purchase date, score) | D14 |
 | Correlation: days vs promise vs stars | **r = −0.27** (weaker; stars drop like a cliff once late, not a line) | CORR(delivered − estimated date, score) | D14 |
 | **Q8 credit card instalments** | paid at once 25,457 · avg R$95.87 · R$2.44M · 2–5: 35,211 · R$147.55 · R$5.20M · 6+: 16,127 · **R$304.21** · R$4.91M → 76,795 payments, R$12.54M (= D9 ✅) | order_payments, credit_card, CASE bands | D14 |
+| Late % proved in Excel (dashboard `data` sheet) | SUM delivered 96,470 · SUM late 6,534 · **6.77%** = SQL ✅ | state table from Task 29, Total row | D15 |
+| Top 3 categories share of GMV | 1.26M + 1.20M + 1.04M = R$3.49M ÷ R$13.49M = **26%** | Q2 results ÷ total GMV | D15 |
+| GMV growth Jan 2017 → 2018 | R$120k → ~R$850–990k/month ≈ **7×**, flat in 2018 | Q1 monthly GMV | D15 |
+| Dashboard KPI cards | GMV R$13.5M · Orders 98,199 · AOV R$137.42 · Repeat 3.0% · Late 6.77% | check: 13,494,400.74 ÷ 98,199 = 137.42 | D15 |
+| Reviews fan-out (Task 35) | joining order_reviews directly → R$13,554,195.31 = **+R$59,794.57 fake GMV** (orders with 2+ reviews) | fixed: review CTE, one row per order | D16 |
+| Dashboard data (Task 35) | **98,199 rows · R$13,494,400.74** ✅ · cols month, year, state, gmv, late 1/0/blank, review | `sql/12_dashboard_data.sql` → `data/clean/dashboard_data.csv` | D16 |
