@@ -90,3 +90,4 @@ Add a row each time we compute something we may quote later (README, interview, 
 | Dashboard KPI cards | GMV R$13.5M · Orders 98,199 · AOV R$137.42 · Repeat 3.0% · Late 6.77% | check: 13,494,400.74 ÷ 98,199 = 137.42 | D15 |
 | Reviews fan-out (Task 35) | joining order_reviews directly → R$13,554,195.31 = **+R$59,794.57 fake GMV** (orders with 2+ reviews) | fixed: review CTE, one row per order | D16 |
 | Dashboard data (Task 35) | **98,199 rows · R$13,494,400.74** ✅ · cols month, year, state, gmv, late 1/0/blank, review | `sql/12_dashboard_data.sql` → `data/clean/dashboard_data.csv` | D16 |
+| Dashboard pivots (Excel, D16) | GMV 20 full months **R$13,449,529.68** (= D14) · late **6.773%** (= Q4) · review on time **4.3** · late **2.3** · **not delivered 1.8** · KPIs 13,494,400.74 / 98,199 / 137.42 / 6.8% / 4.1 | pivots on `dashboard_data`, slicers State + Year | D16 |
